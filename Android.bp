@@ -321,6 +321,9 @@ cc_binary {
     defaults: ["mksh_defaults"],
     recovery: true,
     stem: "sh",
+    cflags: [
+        "-UMKSH_DEFAULT_TMPDIR",
+    ],
 }
 
 cc_binary {
